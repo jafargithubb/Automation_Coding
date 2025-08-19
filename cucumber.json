@@ -1,0 +1,19 @@
+{
+    "default":{
+        "require":[
+
+            "src/steps/**/*.ts",
+            "src/hooks/**/*.ts"
+        ],
+
+        "paths":[
+            "src/features/**/*.feature"
+        ],
+        "requireModule":[
+            "ts-node/register"
+        ],
+        "publishQuiet": true,
+        "format":["progress"]
+        
+    }
+}

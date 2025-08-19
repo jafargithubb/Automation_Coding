@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.1.0",
+    "@playwright/test": "^1.54.2",
+    "cucumber-html-reporter": "^7.2.0",
+    "playwright": "^1.54.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require src/steps/**/*.ts --require src/hooks/**/*.ts src/features/**/*.feature",
+    "test:pet": "cucumber-js --require-module ts-node/register --require src/steps/**/*.ts --require src/hooks/**/*.ts src/features/petSearch.feature",
+    "report": "node reports/report.js"
+  }
+}
